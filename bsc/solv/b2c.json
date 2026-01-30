@@ -1,0 +1,41 @@
+{
+    "blockchainName": "bsc",
+    "chainId": 56,
+    "contracts": [
+        {
+            "address": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+            "contractName": "SolvBTC",
+            "selectors": {
+                "0x095ea7b3": {
+                    "erc20OfInterest": [],
+                    "method": "approve",
+                    "plugin": "Solv"
+                },
+                "0xa9059cbb": {
+                    "erc20OfInterest": [],
+                    "method": "transfer",
+                    "plugin": "Solv"
+                },
+                "0x23b872dd": {
+                    "erc20OfInterest": [],
+                    "method": "transferFrom",
+                    "plugin": "Solv"
+                }
+            }
+        },
+        {
+            "address": "0x30a61591c5bd3b5ae00d26f6b51c8ef0b9945baf",
+            "contractName": "SolvBTCRouterV2",
+            "selectors": {
+                "0x7bde82f2": {
+                    "erc20OfInterest": [
+                        "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7"
+                    ],
+                    "method": "redeem",
+                    "plugin": "Solv"
+                }
+            }
+        }
+    ],
+    "name": "Solv"
+}
